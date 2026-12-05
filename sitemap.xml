@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/cases/dental-no-shows/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/cases/dental-no-shows/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/cases/dental-no-shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/cases/dental-no-shows/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/en/cases/dental-no-shows/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/cases/dental-no-shows/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/cases/dental-no-shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/cases/dental-no-shows/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/cases/salon-double-booking/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/cases/salon-double-booking/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/cases/salon-double-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/cases/salon-double-booking/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/en/cases/salon-double-booking/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/cases/salon-double-booking/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/cases/salon-double-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/cases/salon-double-booking/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/feedback/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/feedback/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/feedback/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/feedback/"/>
+  </url>
+  <url>
+    <loc>https://banquetkuma.github.io/lp-starter-demo/en/feedback/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://banquetkuma.github.io/lp-starter-demo/feedback/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://banquetkuma.github.io/lp-starter-demo/en/feedback/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://banquetkuma.github.io/lp-starter-demo/feedback/"/>
+  </url>
+</urlset>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://banquetkuma.github.io/lp-starter-demo/sitemap.xml

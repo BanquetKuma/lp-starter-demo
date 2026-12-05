@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "source": "sample",
+  "items": [
+    {
+      "id": "sample-1",
+      "number": 1,
+      "title": "予約枠を 10 分単位でも設定したい",
+      "body": "短い施術が多いので、15 分より細かい単位で枠を切れると助かります。",
+      "category": "Ideas",
+      "createdAt": "2026-11-20T09:00:00Z",
+      "url": "",
+      "comments": 2,
+      "upvotes": 5
+    },
+    {
+      "id": "sample-2",
+      "number": 2,
+      "title": "Let clients reply to a reminder to reschedule",
+      "body": "It would help if a client could answer the reminder SMS to pick a new time, instead of calling us.",
+      "category": "Ideas",
+      "createdAt": "2026-11-24T09:00:00Z",
+      "url": "",
+      "comments": 0,
+      "upvotes": 3
+    }
+  ]
+}
